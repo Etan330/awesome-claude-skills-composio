@@ -149,6 +149,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [test-driven-development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) - Use when implementing any feature or bugfix, before writing implementation code.
 - [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/) - Creates isolated git worktrees with smart directory selection and safety verification.
 - [Webapp Testing](./webapp-testing/) - Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots.
+- [ZeroBloat](https://github.com/Etan330/ZeroBloat) - Read-only scanner and Agent Skill that finds duplicate skills, name collisions, dead paths, and privacy risks across 40+ AI coding tools, with lossless slimming and private GitHub vault sync. *By [@Etan330](https://github.com/Etan330)*
 
 ### Data & Analysis
 
